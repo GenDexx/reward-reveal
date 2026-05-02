@@ -1,5 +1,5 @@
 const params = new URLSearchParams(window.location.search);
-
+fetch("https://script.google.com/macros/s/AKfycbzRV-A2t-2g9NlMgF8KfXAuLAZ-_KgNg7LKUHt4Ii2pp-GvgsWHgd-ElPKACYKRROLZaA/exec")
 const code = params.get("code") || "INVALID";
 const creatorName = params.get("name") || "CREATOR";
 const skin = params.get("skin") || "Exclusive Reward";
